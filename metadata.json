@@ -1,0 +1,7 @@
+{
+  "name": "TaxFlow AI - Intelligent Receipt & Expense Manager",
+  "description": "A sophisticated expense tracking application that uses Gemini AI to extract data from receipts, categorize spending, and manage multiple bank accounts for personal and business tax preparation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
